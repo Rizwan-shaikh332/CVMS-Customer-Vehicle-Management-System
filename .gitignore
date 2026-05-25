@@ -1,0 +1,43 @@
+# Git Ignore file for CVMS
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+cron/cron.log
+
+# Uploads (but keep directory)
+uploads/vehicles/*
+!uploads/vehicles/.gitkeep
+
+# PHP
+*.php~
+.php_cs.cache
+
+# Composer
+vendor/
+composer.lock
+
+# Node
+node_modules/
+npm-debug.log
+
+# Temporary files
+tmp/
+temp/
+cache/
+
+# Database backups
+*.sql.bak
+*.sql.zip
